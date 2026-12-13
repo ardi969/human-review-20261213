@@ -1,0 +1,8 @@
+{
+  "name": "human-review-20261213",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "One-line product review of being human, entered in make.fun's bounty."
+}
