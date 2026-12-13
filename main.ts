@@ -66,8 +66,11 @@ const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), line + "\n", "utf8");
 console.log(line);
+// Report both margins, characters and words: the brief caps
+// each one separately, so an edit that stays under the gate
+// could still break the 25-word sentence limit unnoticed.
 console.log(
   `${chars} characters, ${words} words, ` +
     `${Buffer.byteLength(line, "utf8")} bytes, ` +
-    `${180 - chars} under the gate`,
+    `${180 - chars} under the gate, ${25 - words} words to spare`,
 );
